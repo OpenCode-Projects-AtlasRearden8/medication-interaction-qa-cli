@@ -1,0 +1,6 @@
+Problem: Patients on multiple medications struggle to understand potential interactions between their prescriptions; e.g., a 68-year-old on warfarin, amiodarone, and simvastatin worries about bleeding risk but cannot reach their pharmacist until Monday.
+Who: Adults managing 3+ chronic medications, caregivers, and healthcare students seeking plain-English interaction education.
+Today: They call pharmacists (long hold times, limited hours), search web forums (unreliable, contradictory), or use commercial apps (require accounts, send data to cloud, lack local-first privacy).
+Alternatives: 1) Drugs.com Interaction Checker - requires internet, sends medication list to servers, no local LLM option. 2) Epocrates - requires login, subscription for full features, cloud-only.
+Why this wins: Runs fully offline with local LLMs (Ollama, LM Studio, etc.), zero data leaves the machine, configurable OpenAI-compatible endpoint, plain-English verdict with mandatory disclaimer, designed for education not advice.
+VERDICT: BUILD

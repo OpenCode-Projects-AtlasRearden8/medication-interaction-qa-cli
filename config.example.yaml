@@ -1,0 +1,7 @@
+# Example configuration for Medication Interaction QA CLI
+# Copy to config.yaml and edit to match your local LLM endpoint
+
+endpoint: http://localhost:11434/v1
+model: llama3
+temperature: 0.3
+max_tokens: 500
