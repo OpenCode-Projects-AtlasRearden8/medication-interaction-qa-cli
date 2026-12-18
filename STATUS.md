@@ -16,7 +16,8 @@ A Python command-line tool that answers medication interaction questions using l
 | `medinteract/__main__.py` | Entry point for `python -m medinteract` |
 | `medinteract/cli.py` | Core CLI: arg parsing, LLM prompt, output formatting |
 | `medinteract/config.yaml` | Default config with localhost:11434/v1 + llama3 |
-| `tests/test_cli.py` | 8 pytest tests, all pass offline, mocked requests |
+| `tests/test_cli.py` | 9 pytest tests, all pass offline, mocked requests |
+| `.gitignore` | Excludes __pycache__ and pytest cache |
 | `.git/` | Git repo, initial commit |
 
 **How it works:**
@@ -85,11 +86,11 @@ pip install pytest
 pytest
 ```
 
-All 8 tests pass offline with mocked network responses. No API keys or external services required.
+All 9 tests pass offline with mocked network responses. No API keys or external services required.
 
 ## Verification results
 
-- **Tests:** 8/8 passed with `python3 -m pytest tests/ -v`
+- **Tests:** 9/9 passed with `python3 -m pytest tests/ -v`
 - **CLI help:** `python -m medinteract --help` works
 - **Error handling:** Missing args exits with code 1, clear error messages
 - **Config loading:** YAML config loads correctly with fallback defaults
